@@ -1,6 +1,14 @@
 # Data dictionary
 
-This project uses the U.S. Department of Transportation Bureau of Transportation Statistics (BTS) on-time performance data. The January 2025 BTS file has more than 100 source columns; `scripts/prepare_bts_csv.py` maps the required fields below into the project schema.
+This project uses the U.S. Department of Transportation Bureau of Transportation Statistics (BTS) on-time performance data for January–December 2025. Each monthly BTS file has more than 100 source columns; `scripts/prepare_bts_csv.py` reads the zips directly and maps the required fields below into the project schema.
+
+## Sources
+
+| File | Source | Notes |
+| --- | --- | --- |
+| `data/raw/bts/ontime_2025_MM.zip` | BTS pre-zipped monthly files: `https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_<M>.zip` (M = 1–12, no leading zero) | Direct links; avoids the TranStats query form |
+| `data/raw/ourairports/airports.csv` | OurAirports, `https://davidmegginson.github.io/ourairports-data/airports.csv` (public domain) | Airport name, city, state, latitude, longitude; matched on `iata_code` |
+| `data/reference/carriers.csv` | The 2025 reporting carriers, with names copied from BTS `L_UNIQUE_CARRIERS` (verified against the downloaded lookup; committed to the repo) | Small and stable, so it needs no download; the prep script warns if a carrier code in the data is missing |
 
 | Column | Type | Meaning | Notes |
 | --- | --- | --- | --- |
@@ -37,4 +45,5 @@ The cleaned table `flights` adds the following business logic:
 - Cancelled and diverted flights are excluded from the analysis table because they are operationally different from completed flights.
 - Rows with missing `arr_delay` values are excluded before KPI generation to avoid skewed delay metrics.
 - Cause columns are treated as additive components that should roughly reconcile to the total arrival delay when `is_delayed = 1`.
-- The BTS airport lookup provides airport descriptions but no coordinates. `dim_airport.latitude` and `dim_airport.longitude` are currently null, so map exports need a separate coordinate source.
+- `dim_airport` comes from OurAirports and holds only airports that appear in the flights. When an IATA code has several OurAirports rows, the prep script prefers open airports with scheduled service, then larger airport types. Codes with no `iata_code` match fall back to OurAirports `keywords`, which keep old codes of renamed airports: BTS 2025 reports Palm Beach as `PBI`, while OurAirports now lists it as `DJT`. `state` is the US state code, or the territory code (PR, VI, GU, AS, MP).
+- `dim_carrier` holds only carriers that appear in the flights.

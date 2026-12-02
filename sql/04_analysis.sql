@@ -9,7 +9,7 @@ SELECT
     SUM(GREATEST(arr_delay, 0)) AS total_delay_min
 FROM flights;
 
--- Q1: Top routes by total delay minutes; the pilot uses 100 flights per route.
+-- Q1: Top routes by total delay minutes; full-year minimum of 1,000 flights per route.
 SELECT
     route,
     COUNT(*) AS flights,
@@ -18,11 +18,11 @@ SELECT
     SUM(GREATEST(arr_delay, 0)) AS total_delay_min
 FROM flights
 GROUP BY route
-HAVING COUNT(*) >= 100
+HAVING COUNT(*) >= 1000
 ORDER BY total_delay_min DESC
 LIMIT 20;
 
--- Q1: Top routes by delay rate (reliability), using the same pilot volume filter.
+-- Q1: Top routes by delay rate (reliability), using the same 1,000-flight volume filter.
 SELECT
     route,
     COUNT(*) AS flights,
@@ -31,7 +31,7 @@ SELECT
     SUM(GREATEST(arr_delay, 0)) AS total_delay_min
 FROM flights
 GROUP BY route
-HAVING COUNT(*) >= 100
+HAVING COUNT(*) >= 1000
 ORDER BY pct_delayed DESC
 LIMIT 20;
 
