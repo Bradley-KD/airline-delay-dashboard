@@ -1,1 +1,8 @@
-data/ra/
+data/raw/
+*.zip
+*.csv.gz
+.DS_Store
+__pycache__/
+.venv/
+*.log
+
