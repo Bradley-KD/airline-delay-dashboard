@@ -1,14 +1,26 @@
 ```markdown
 # Airline Delay & On-Time Performance Dashboard: Project Guide
 
-Analyzed 100K airline flights to find which routes and causes drive delays, and estimated the cost impact.
-
-**Tools:** PostgreSQL + DBeaver (SQL), Tableau Public (Dashboard), Git/GitHub | **Status:** In progress... | **Live dashboard:** N/A
+**Tools:** PostgreSQL + DBeaver (SQL), Tableau Public (Dashboard), Git/GitHub
+**Status:** In progress...
+**Live dashboard:** N/A
 
 ![Dashboard preview](images/dashboard.png)
 
 ## Business question
 Which routes and delay causes cost the most, and where should operations focus first?
+
+Q1: Which routes have the worst delay performance (frequency and total minutes)?
+Q2: What share of delay minutes does each cause account for (carrier, weather, NAS, security, late aircraft)?
+Q3: What is the estimated cost of those delays?
+
+## Definition of Metrics
+*- Delayed flight:* arrival delay >= 15 minutes (US DOT standard).
+*- On-time %:* share of completed (non-cancelled, non-diverted) flights not delayed.
+*- delay minutes:* GREATEST(arr_delay, 0), so early arrivals do not offset late ones.
+*- Route:* directional(JFK-LAX and LAX-JFK are separate).
+
+*Done on one calendar year of US domestic flights(about 7M rows)
 
 ## Key findings
 1. [Finding with a number. Example: 3 routes account for 41% of total delay minutes.]
