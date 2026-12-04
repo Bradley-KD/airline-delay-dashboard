@@ -1,0 +1,841 @@
+month,carrier,carrier_name,cause,minutes
+1,AA,American Airlines Inc.,Carrier,413376.00
+1,AA,American Airlines Inc.,Late aircraft,424388.00
+1,AA,American Airlines Inc.,NAS,188499.00
+1,AA,American Airlines Inc.,Security,1969.00
+1,AA,American Airlines Inc.,Weather,81734.00
+1,AS,Alaska Airlines Inc.,Carrier,48474.00
+1,AS,Alaska Airlines Inc.,Late aircraft,57916.00
+1,AS,Alaska Airlines Inc.,NAS,39258.00
+1,AS,Alaska Airlines Inc.,Security,1163.00
+1,AS,Alaska Airlines Inc.,Weather,11786.00
+1,B6,JetBlue Airways,Carrier,81987.00
+1,B6,JetBlue Airways,Late aircraft,109358.00
+1,B6,JetBlue Airways,NAS,65543.00
+1,B6,JetBlue Airways,Security,528.00
+1,B6,JetBlue Airways,Weather,5995.00
+1,DL,Delta Air Lines Inc.,Carrier,473239.00
+1,DL,Delta Air Lines Inc.,Late aircraft,305736.00
+1,DL,Delta Air Lines Inc.,NAS,222491.00
+1,DL,Delta Air Lines Inc.,Security,296.00
+1,DL,Delta Air Lines Inc.,Weather,131009.00
+1,F9,Frontier Airlines Inc.,Carrier,88123.00
+1,F9,Frontier Airlines Inc.,Late aircraft,147311.00
+1,F9,Frontier Airlines Inc.,NAS,57821.00
+1,F9,Frontier Airlines Inc.,Security,0.00
+1,F9,Frontier Airlines Inc.,Weather,10853.00
+1,G4,Allegiant Air,Carrier,55149.00
+1,G4,Allegiant Air,Late aircraft,70966.00
+1,G4,Allegiant Air,NAS,32543.00
+1,G4,Allegiant Air,Security,486.00
+1,G4,Allegiant Air,Weather,34625.00
+1,HA,Hawaiian Airlines Inc.,Carrier,28966.00
+1,HA,Hawaiian Airlines Inc.,Late aircraft,26469.00
+1,HA,Hawaiian Airlines Inc.,NAS,253.00
+1,HA,Hawaiian Airlines Inc.,Security,28.00
+1,HA,Hawaiian Airlines Inc.,Weather,8618.00
+1,MQ,Envoy Air,Carrier,72749.00
+1,MQ,Envoy Air,Late aircraft,101293.00
+1,MQ,Envoy Air,NAS,63825.00
+1,MQ,Envoy Air,Security,412.00
+1,MQ,Envoy Air,Weather,41204.00
+1,NK,Spirit Air Lines,Carrier,49519.00
+1,NK,Spirit Air Lines,Late aircraft,49986.00
+1,NK,Spirit Air Lines,NAS,76094.00
+1,NK,Spirit Air Lines,Security,860.00
+1,NK,Spirit Air Lines,Weather,2946.00
+1,OH,PSA Airlines Inc.,Carrier,122939.00
+1,OH,PSA Airlines Inc.,Late aircraft,196021.00
+1,OH,PSA Airlines Inc.,NAS,63227.00
+1,OH,PSA Airlines Inc.,Security,925.00
+1,OH,PSA Airlines Inc.,Weather,46314.00
+1,OO,SkyWest Airlines Inc.,Carrier,541772.00
+1,OO,SkyWest Airlines Inc.,Late aircraft,235074.00
+1,OO,SkyWest Airlines Inc.,NAS,156670.00
+1,OO,SkyWest Airlines Inc.,Security,1020.00
+1,OO,SkyWest Airlines Inc.,Weather,181519.00
+1,UA,United Air Lines Inc.,Carrier,225300.00
+1,UA,United Air Lines Inc.,Late aircraft,248856.00
+1,UA,United Air Lines Inc.,NAS,170665.00
+1,UA,United Air Lines Inc.,Security,0.00
+1,UA,United Air Lines Inc.,Weather,29376.00
+1,WN,Southwest Airlines Co.,Carrier,239675.00
+1,WN,Southwest Airlines Co.,Late aircraft,370449.00
+1,WN,Southwest Airlines Co.,NAS,161075.00
+1,WN,Southwest Airlines Co.,Security,2682.00
+1,WN,Southwest Airlines Co.,Weather,32973.00
+1,YX,Republic Airline,Carrier,69618.00
+1,YX,Republic Airline,Late aircraft,66936.00
+1,YX,Republic Airline,NAS,83863.00
+1,YX,Republic Airline,Security,181.00
+1,YX,Republic Airline,Weather,11020.00
+2,AA,American Airlines Inc.,Carrier,412062.00
+2,AA,American Airlines Inc.,Late aircraft,443149.00
+2,AA,American Airlines Inc.,NAS,199331.00
+2,AA,American Airlines Inc.,Security,1668.00
+2,AA,American Airlines Inc.,Weather,57510.00
+2,AS,Alaska Airlines Inc.,Carrier,47557.00
+2,AS,Alaska Airlines Inc.,Late aircraft,62012.00
+2,AS,Alaska Airlines Inc.,NAS,57993.00
+2,AS,Alaska Airlines Inc.,Security,757.00
+2,AS,Alaska Airlines Inc.,Weather,9634.00
+2,B6,JetBlue Airways,Carrier,91809.00
+2,B6,JetBlue Airways,Late aircraft,171433.00
+2,B6,JetBlue Airways,NAS,103210.00
+2,B6,JetBlue Airways,Security,784.00
+2,B6,JetBlue Airways,Weather,14700.00
+2,DL,Delta Air Lines Inc.,Carrier,439238.00
+2,DL,Delta Air Lines Inc.,Late aircraft,290809.00
+2,DL,Delta Air Lines Inc.,NAS,203865.00
+2,DL,Delta Air Lines Inc.,Security,598.00
+2,DL,Delta Air Lines Inc.,Weather,58542.00
+2,F9,Frontier Airlines Inc.,Carrier,82209.00
+2,F9,Frontier Airlines Inc.,Late aircraft,160804.00
+2,F9,Frontier Airlines Inc.,NAS,62824.00
+2,F9,Frontier Airlines Inc.,Security,0.00
+2,F9,Frontier Airlines Inc.,Weather,6852.00
+2,G4,Allegiant Air,Carrier,57126.00
+2,G4,Allegiant Air,Late aircraft,80367.00
+2,G4,Allegiant Air,NAS,55203.00
+2,G4,Allegiant Air,Security,693.00
+2,G4,Allegiant Air,Weather,24856.00
+2,HA,Hawaiian Airlines Inc.,Carrier,27850.00
+2,HA,Hawaiian Airlines Inc.,Late aircraft,17850.00
+2,HA,Hawaiian Airlines Inc.,NAS,648.00
+2,HA,Hawaiian Airlines Inc.,Security,110.00
+2,HA,Hawaiian Airlines Inc.,Weather,1969.00
+2,MQ,Envoy Air,Carrier,59412.00
+2,MQ,Envoy Air,Late aircraft,91996.00
+2,MQ,Envoy Air,NAS,57473.00
+2,MQ,Envoy Air,Security,296.00
+2,MQ,Envoy Air,Weather,24469.00
+2,NK,Spirit Air Lines,Carrier,48618.00
+2,NK,Spirit Air Lines,Late aircraft,45516.00
+2,NK,Spirit Air Lines,NAS,114943.00
+2,NK,Spirit Air Lines,Security,494.00
+2,NK,Spirit Air Lines,Weather,2469.00
+2,OH,PSA Airlines Inc.,Carrier,173166.00
+2,OH,PSA Airlines Inc.,Late aircraft,296924.00
+2,OH,PSA Airlines Inc.,NAS,79091.00
+2,OH,PSA Airlines Inc.,Security,386.00
+2,OH,PSA Airlines Inc.,Weather,33905.00
+2,OO,SkyWest Airlines Inc.,Carrier,542935.00
+2,OO,SkyWest Airlines Inc.,Late aircraft,263987.00
+2,OO,SkyWest Airlines Inc.,NAS,162303.00
+2,OO,SkyWest Airlines Inc.,Security,663.00
+2,OO,SkyWest Airlines Inc.,Weather,165502.00
+2,UA,United Air Lines Inc.,Carrier,195080.00
+2,UA,United Air Lines Inc.,Late aircraft,249320.00
+2,UA,United Air Lines Inc.,NAS,231583.00
+2,UA,United Air Lines Inc.,Security,52.00
+2,UA,United Air Lines Inc.,Weather,46868.00
+2,WN,Southwest Airlines Co.,Carrier,246600.00
+2,WN,Southwest Airlines Co.,Late aircraft,443046.00
+2,WN,Southwest Airlines Co.,NAS,214121.00
+2,WN,Southwest Airlines Co.,Security,1983.00
+2,WN,Southwest Airlines Co.,Weather,19974.00
+2,YX,Republic Airline,Carrier,90072.00
+2,YX,Republic Airline,Late aircraft,118298.00
+2,YX,Republic Airline,NAS,124245.00
+2,YX,Republic Airline,Security,250.00
+2,YX,Republic Airline,Weather,18949.00
+3,AA,American Airlines Inc.,Carrier,485938.00
+3,AA,American Airlines Inc.,Late aircraft,669660.00
+3,AA,American Airlines Inc.,NAS,266089.00
+3,AA,American Airlines Inc.,Security,1800.00
+3,AA,American Airlines Inc.,Weather,85461.00
+3,AS,Alaska Airlines Inc.,Carrier,50098.00
+3,AS,Alaska Airlines Inc.,Late aircraft,71000.00
+3,AS,Alaska Airlines Inc.,NAS,52056.00
+3,AS,Alaska Airlines Inc.,Security,358.00
+3,AS,Alaska Airlines Inc.,Weather,7044.00
+3,B6,JetBlue Airways,Carrier,101268.00
+3,B6,JetBlue Airways,Late aircraft,165510.00
+3,B6,JetBlue Airways,NAS,98422.00
+3,B6,JetBlue Airways,Security,517.00
+3,B6,JetBlue Airways,Weather,9162.00
+3,DL,Delta Air Lines Inc.,Carrier,462197.00
+3,DL,Delta Air Lines Inc.,Late aircraft,368664.00
+3,DL,Delta Air Lines Inc.,NAS,241077.00
+3,DL,Delta Air Lines Inc.,Security,529.00
+3,DL,Delta Air Lines Inc.,Weather,43377.00
+3,F9,Frontier Airlines Inc.,Carrier,111345.00
+3,F9,Frontier Airlines Inc.,Late aircraft,183557.00
+3,F9,Frontier Airlines Inc.,NAS,77545.00
+3,F9,Frontier Airlines Inc.,Security,0.00
+3,F9,Frontier Airlines Inc.,Weather,4554.00
+3,G4,Allegiant Air,Carrier,71862.00
+3,G4,Allegiant Air,Late aircraft,98912.00
+3,G4,Allegiant Air,NAS,66804.00
+3,G4,Allegiant Air,Security,1315.00
+3,G4,Allegiant Air,Weather,15985.00
+3,HA,Hawaiian Airlines Inc.,Carrier,29125.00
+3,HA,Hawaiian Airlines Inc.,Late aircraft,24480.00
+3,HA,Hawaiian Airlines Inc.,NAS,259.00
+3,HA,Hawaiian Airlines Inc.,Security,353.00
+3,HA,Hawaiian Airlines Inc.,Weather,2120.00
+3,MQ,Envoy Air,Carrier,70703.00
+3,MQ,Envoy Air,Late aircraft,123831.00
+3,MQ,Envoy Air,NAS,66927.00
+3,MQ,Envoy Air,Security,555.00
+3,MQ,Envoy Air,Weather,30163.00
+3,NK,Spirit Air Lines,Carrier,67492.00
+3,NK,Spirit Air Lines,Late aircraft,61033.00
+3,NK,Spirit Air Lines,NAS,146176.00
+3,NK,Spirit Air Lines,Security,458.00
+3,NK,Spirit Air Lines,Weather,9757.00
+3,OH,PSA Airlines Inc.,Carrier,135882.00
+3,OH,PSA Airlines Inc.,Late aircraft,230035.00
+3,OH,PSA Airlines Inc.,NAS,58413.00
+3,OH,PSA Airlines Inc.,Security,721.00
+3,OH,PSA Airlines Inc.,Weather,35893.00
+3,OO,SkyWest Airlines Inc.,Carrier,539058.00
+3,OO,SkyWest Airlines Inc.,Late aircraft,213556.00
+3,OO,SkyWest Airlines Inc.,NAS,181750.00
+3,OO,SkyWest Airlines Inc.,Security,858.00
+3,OO,SkyWest Airlines Inc.,Weather,158294.00
+3,UA,United Air Lines Inc.,Carrier,214753.00
+3,UA,United Air Lines Inc.,Late aircraft,304128.00
+3,UA,United Air Lines Inc.,NAS,237175.00
+3,UA,United Air Lines Inc.,Security,129.00
+3,UA,United Air Lines Inc.,Weather,41423.00
+3,WN,Southwest Airlines Co.,Carrier,342671.00
+3,WN,Southwest Airlines Co.,Late aircraft,663147.00
+3,WN,Southwest Airlines Co.,NAS,240738.00
+3,WN,Southwest Airlines Co.,Security,2829.00
+3,WN,Southwest Airlines Co.,Weather,32021.00
+3,YX,Republic Airline,Carrier,79226.00
+3,YX,Republic Airline,Late aircraft,103567.00
+3,YX,Republic Airline,NAS,99373.00
+3,YX,Republic Airline,Security,251.00
+3,YX,Republic Airline,Weather,16939.00
+4,AA,American Airlines Inc.,Carrier,491631.00
+4,AA,American Airlines Inc.,Late aircraft,705011.00
+4,AA,American Airlines Inc.,NAS,244861.00
+4,AA,American Airlines Inc.,Security,1733.00
+4,AA,American Airlines Inc.,Weather,82080.00
+4,AS,Alaska Airlines Inc.,Carrier,52461.00
+4,AS,Alaska Airlines Inc.,Late aircraft,68345.00
+4,AS,Alaska Airlines Inc.,NAS,48657.00
+4,AS,Alaska Airlines Inc.,Security,657.00
+4,AS,Alaska Airlines Inc.,Weather,3490.00
+4,B6,JetBlue Airways,Carrier,64922.00
+4,B6,JetBlue Airways,Late aircraft,89612.00
+4,B6,JetBlue Airways,NAS,58830.00
+4,B6,JetBlue Airways,Security,177.00
+4,B6,JetBlue Airways,Weather,3028.00
+4,DL,Delta Air Lines Inc.,Carrier,458932.00
+4,DL,Delta Air Lines Inc.,Late aircraft,302209.00
+4,DL,Delta Air Lines Inc.,NAS,205423.00
+4,DL,Delta Air Lines Inc.,Security,718.00
+4,DL,Delta Air Lines Inc.,Weather,46464.00
+4,F9,Frontier Airlines Inc.,Carrier,109086.00
+4,F9,Frontier Airlines Inc.,Late aircraft,195398.00
+4,F9,Frontier Airlines Inc.,NAS,62141.00
+4,F9,Frontier Airlines Inc.,Security,0.00
+4,F9,Frontier Airlines Inc.,Weather,10195.00
+4,G4,Allegiant Air,Carrier,57905.00
+4,G4,Allegiant Air,Late aircraft,70851.00
+4,G4,Allegiant Air,NAS,27288.00
+4,G4,Allegiant Air,Security,4134.00
+4,G4,Allegiant Air,Weather,11355.00
+4,HA,Hawaiian Airlines Inc.,Carrier,28826.00
+4,HA,Hawaiian Airlines Inc.,Late aircraft,15673.00
+4,HA,Hawaiian Airlines Inc.,NAS,1312.00
+4,HA,Hawaiian Airlines Inc.,Security,129.00
+4,HA,Hawaiian Airlines Inc.,Weather,1164.00
+4,MQ,Envoy Air,Carrier,67498.00
+4,MQ,Envoy Air,Late aircraft,133060.00
+4,MQ,Envoy Air,NAS,79281.00
+4,MQ,Envoy Air,Security,234.00
+4,MQ,Envoy Air,Weather,39238.00
+4,NK,Spirit Air Lines,Carrier,59143.00
+4,NK,Spirit Air Lines,Late aircraft,61610.00
+4,NK,Spirit Air Lines,NAS,103233.00
+4,NK,Spirit Air Lines,Security,625.00
+4,NK,Spirit Air Lines,Weather,5274.00
+4,OH,PSA Airlines Inc.,Carrier,136521.00
+4,OH,PSA Airlines Inc.,Late aircraft,229221.00
+4,OH,PSA Airlines Inc.,NAS,58757.00
+4,OH,PSA Airlines Inc.,Security,507.00
+4,OH,PSA Airlines Inc.,Weather,14271.00
+4,OO,SkyWest Airlines Inc.,Carrier,436207.00
+4,OO,SkyWest Airlines Inc.,Late aircraft,164722.00
+4,OO,SkyWest Airlines Inc.,NAS,195305.00
+4,OO,SkyWest Airlines Inc.,Security,2623.00
+4,OO,SkyWest Airlines Inc.,Weather,135673.00
+4,UA,United Air Lines Inc.,Carrier,206353.00
+4,UA,United Air Lines Inc.,Late aircraft,310244.00
+4,UA,United Air Lines Inc.,NAS,312686.00
+4,UA,United Air Lines Inc.,Security,0.00
+4,UA,United Air Lines Inc.,Weather,34049.00
+4,WN,Southwest Airlines Co.,Carrier,321725.00
+4,WN,Southwest Airlines Co.,Late aircraft,654208.00
+4,WN,Southwest Airlines Co.,NAS,248095.00
+4,WN,Southwest Airlines Co.,Security,3144.00
+4,WN,Southwest Airlines Co.,Weather,36164.00
+4,YX,Republic Airline,Carrier,72371.00
+4,YX,Republic Airline,Late aircraft,85593.00
+4,YX,Republic Airline,NAS,97648.00
+4,YX,Republic Airline,Security,110.00
+4,YX,Republic Airline,Weather,11278.00
+5,AA,American Airlines Inc.,Carrier,536873.00
+5,AA,American Airlines Inc.,Late aircraft,782286.00
+5,AA,American Airlines Inc.,NAS,330584.00
+5,AA,American Airlines Inc.,Security,2258.00
+5,AA,American Airlines Inc.,Weather,146627.00
+5,AS,Alaska Airlines Inc.,Carrier,66414.00
+5,AS,Alaska Airlines Inc.,Late aircraft,105188.00
+5,AS,Alaska Airlines Inc.,NAS,93945.00
+5,AS,Alaska Airlines Inc.,Security,860.00
+5,AS,Alaska Airlines Inc.,Weather,7549.00
+5,B6,JetBlue Airways,Carrier,82398.00
+5,B6,JetBlue Airways,Late aircraft,138553.00
+5,B6,JetBlue Airways,NAS,132723.00
+5,B6,JetBlue Airways,Security,137.00
+5,B6,JetBlue Airways,Weather,11568.00
+5,DL,Delta Air Lines Inc.,Carrier,550712.00
+5,DL,Delta Air Lines Inc.,Late aircraft,438948.00
+5,DL,Delta Air Lines Inc.,NAS,334353.00
+5,DL,Delta Air Lines Inc.,Security,1281.00
+5,DL,Delta Air Lines Inc.,Weather,60425.00
+5,F9,Frontier Airlines Inc.,Carrier,107120.00
+5,F9,Frontier Airlines Inc.,Late aircraft,216234.00
+5,F9,Frontier Airlines Inc.,NAS,85757.00
+5,F9,Frontier Airlines Inc.,Security,0.00
+5,F9,Frontier Airlines Inc.,Weather,22835.00
+5,G4,Allegiant Air,Carrier,70033.00
+5,G4,Allegiant Air,Late aircraft,88356.00
+5,G4,Allegiant Air,NAS,33867.00
+5,G4,Allegiant Air,Security,83.00
+5,G4,Allegiant Air,Weather,31660.00
+5,HA,Hawaiian Airlines Inc.,Carrier,30469.00
+5,HA,Hawaiian Airlines Inc.,Late aircraft,12100.00
+5,HA,Hawaiian Airlines Inc.,NAS,367.00
+5,HA,Hawaiian Airlines Inc.,Security,138.00
+5,HA,Hawaiian Airlines Inc.,Weather,183.00
+5,MQ,Envoy Air,Carrier,69013.00
+5,MQ,Envoy Air,Late aircraft,139315.00
+5,MQ,Envoy Air,NAS,83742.00
+5,MQ,Envoy Air,Security,375.00
+5,MQ,Envoy Air,Weather,51272.00
+5,NK,Spirit Air Lines,Carrier,62719.00
+5,NK,Spirit Air Lines,Late aircraft,71459.00
+5,NK,Spirit Air Lines,NAS,196521.00
+5,NK,Spirit Air Lines,Security,942.00
+5,NK,Spirit Air Lines,Weather,9745.00
+5,OH,PSA Airlines Inc.,Carrier,163621.00
+5,OH,PSA Airlines Inc.,Late aircraft,287279.00
+5,OH,PSA Airlines Inc.,NAS,85991.00
+5,OH,PSA Airlines Inc.,Security,609.00
+5,OH,PSA Airlines Inc.,Weather,37593.00
+5,OO,SkyWest Airlines Inc.,Carrier,477415.00
+5,OO,SkyWest Airlines Inc.,Late aircraft,192801.00
+5,OO,SkyWest Airlines Inc.,NAS,218738.00
+5,OO,SkyWest Airlines Inc.,Security,2275.00
+5,OO,SkyWest Airlines Inc.,Weather,166465.00
+5,UA,United Air Lines Inc.,Carrier,286678.00
+5,UA,United Air Lines Inc.,Late aircraft,407693.00
+5,UA,United Air Lines Inc.,NAS,496941.00
+5,UA,United Air Lines Inc.,Security,42.00
+5,UA,United Air Lines Inc.,Weather,73018.00
+5,WN,Southwest Airlines Co.,Carrier,395335.00
+5,WN,Southwest Airlines Co.,Late aircraft,816825.00
+5,WN,Southwest Airlines Co.,NAS,350808.00
+5,WN,Southwest Airlines Co.,Security,1740.00
+5,WN,Southwest Airlines Co.,Weather,64692.00
+5,YX,Republic Airline,Carrier,91764.00
+5,YX,Republic Airline,Late aircraft,164554.00
+5,YX,Republic Airline,NAS,203295.00
+5,YX,Republic Airline,Security,586.00
+5,YX,Republic Airline,Weather,25121.00
+6,AA,American Airlines Inc.,Carrier,715003.00
+6,AA,American Airlines Inc.,Late aircraft,1127962.00
+6,AA,American Airlines Inc.,NAS,373066.00
+6,AA,American Airlines Inc.,Security,2082.00
+6,AA,American Airlines Inc.,Weather,192717.00
+6,AS,Alaska Airlines Inc.,Carrier,88720.00
+6,AS,Alaska Airlines Inc.,Late aircraft,145839.00
+6,AS,Alaska Airlines Inc.,NAS,94096.00
+6,AS,Alaska Airlines Inc.,Security,2462.00
+6,AS,Alaska Airlines Inc.,Weather,9757.00
+6,B6,JetBlue Airways,Carrier,110963.00
+6,B6,JetBlue Airways,Late aircraft,167565.00
+6,B6,JetBlue Airways,NAS,125761.00
+6,B6,JetBlue Airways,Security,1185.00
+6,B6,JetBlue Airways,Weather,13718.00
+6,DL,Delta Air Lines Inc.,Carrier,752423.00
+6,DL,Delta Air Lines Inc.,Late aircraft,581465.00
+6,DL,Delta Air Lines Inc.,NAS,373173.00
+6,DL,Delta Air Lines Inc.,Security,1154.00
+6,DL,Delta Air Lines Inc.,Weather,102339.00
+6,F9,Frontier Airlines Inc.,Carrier,143014.00
+6,F9,Frontier Airlines Inc.,Late aircraft,265914.00
+6,F9,Frontier Airlines Inc.,NAS,92134.00
+6,F9,Frontier Airlines Inc.,Security,0.00
+6,F9,Frontier Airlines Inc.,Weather,16022.00
+6,G4,Allegiant Air,Carrier,91628.00
+6,G4,Allegiant Air,Late aircraft,156115.00
+6,G4,Allegiant Air,NAS,54066.00
+6,G4,Allegiant Air,Security,1428.00
+6,G4,Allegiant Air,Weather,44180.00
+6,HA,Hawaiian Airlines Inc.,Carrier,40909.00
+6,HA,Hawaiian Airlines Inc.,Late aircraft,19742.00
+6,HA,Hawaiian Airlines Inc.,NAS,535.00
+6,HA,Hawaiian Airlines Inc.,Security,1119.00
+6,HA,Hawaiian Airlines Inc.,Weather,267.00
+6,MQ,Envoy Air,Carrier,92634.00
+6,MQ,Envoy Air,Late aircraft,201330.00
+6,MQ,Envoy Air,NAS,95747.00
+6,MQ,Envoy Air,Security,470.00
+6,MQ,Envoy Air,Weather,45227.00
+6,NK,Spirit Air Lines,Carrier,81962.00
+6,NK,Spirit Air Lines,Late aircraft,80248.00
+6,NK,Spirit Air Lines,NAS,144348.00
+6,NK,Spirit Air Lines,Security,1597.00
+6,NK,Spirit Air Lines,Weather,12703.00
+6,OH,PSA Airlines Inc.,Carrier,186919.00
+6,OH,PSA Airlines Inc.,Late aircraft,346080.00
+6,OH,PSA Airlines Inc.,NAS,97777.00
+6,OH,PSA Airlines Inc.,Security,446.00
+6,OH,PSA Airlines Inc.,Weather,77563.00
+6,OO,SkyWest Airlines Inc.,Carrier,790247.00
+6,OO,SkyWest Airlines Inc.,Late aircraft,348379.00
+6,OO,SkyWest Airlines Inc.,NAS,290717.00
+6,OO,SkyWest Airlines Inc.,Security,3229.00
+6,OO,SkyWest Airlines Inc.,Weather,175914.00
+6,UA,United Air Lines Inc.,Carrier,330250.00
+6,UA,United Air Lines Inc.,Late aircraft,499912.00
+6,UA,United Air Lines Inc.,NAS,416238.00
+6,UA,United Air Lines Inc.,Security,118.00
+6,UA,United Air Lines Inc.,Weather,91957.00
+6,WN,Southwest Airlines Co.,Carrier,527804.00
+6,WN,Southwest Airlines Co.,Late aircraft,1096328.00
+6,WN,Southwest Airlines Co.,NAS,363448.00
+6,WN,Southwest Airlines Co.,Security,4725.00
+6,WN,Southwest Airlines Co.,Weather,69296.00
+6,YX,Republic Airline,Carrier,143115.00
+6,YX,Republic Airline,Late aircraft,227697.00
+6,YX,Republic Airline,NAS,185903.00
+6,YX,Republic Airline,Security,266.00
+6,YX,Republic Airline,Weather,41391.00
+7,AA,American Airlines Inc.,Carrier,863804.00
+7,AA,American Airlines Inc.,Late aircraft,1364362.00
+7,AA,American Airlines Inc.,NAS,377609.00
+7,AA,American Airlines Inc.,Security,2238.00
+7,AA,American Airlines Inc.,Weather,181286.00
+7,AS,Alaska Airlines Inc.,Carrier,96593.00
+7,AS,Alaska Airlines Inc.,Late aircraft,169521.00
+7,AS,Alaska Airlines Inc.,NAS,99825.00
+7,AS,Alaska Airlines Inc.,Security,2125.00
+7,AS,Alaska Airlines Inc.,Weather,13437.00
+7,B6,JetBlue Airways,Carrier,172153.00
+7,B6,JetBlue Airways,Late aircraft,255318.00
+7,B6,JetBlue Airways,NAS,170039.00
+7,B6,JetBlue Airways,Security,822.00
+7,B6,JetBlue Airways,Weather,21060.00
+7,DL,Delta Air Lines Inc.,Carrier,740038.00
+7,DL,Delta Air Lines Inc.,Late aircraft,583345.00
+7,DL,Delta Air Lines Inc.,NAS,384158.00
+7,DL,Delta Air Lines Inc.,Security,524.00
+7,DL,Delta Air Lines Inc.,Weather,100784.00
+7,F9,Frontier Airlines Inc.,Carrier,158186.00
+7,F9,Frontier Airlines Inc.,Late aircraft,245311.00
+7,F9,Frontier Airlines Inc.,NAS,101657.00
+7,F9,Frontier Airlines Inc.,Security,0.00
+7,F9,Frontier Airlines Inc.,Weather,19856.00
+7,G4,Allegiant Air,Carrier,116832.00
+7,G4,Allegiant Air,Late aircraft,155504.00
+7,G4,Allegiant Air,NAS,63192.00
+7,G4,Allegiant Air,Security,519.00
+7,G4,Allegiant Air,Weather,45446.00
+7,HA,Hawaiian Airlines Inc.,Carrier,46542.00
+7,HA,Hawaiian Airlines Inc.,Late aircraft,24235.00
+7,HA,Hawaiian Airlines Inc.,NAS,1143.00
+7,HA,Hawaiian Airlines Inc.,Security,285.00
+7,HA,Hawaiian Airlines Inc.,Weather,1303.00
+7,MQ,Envoy Air,Carrier,86559.00
+7,MQ,Envoy Air,Late aircraft,207097.00
+7,MQ,Envoy Air,NAS,95882.00
+7,MQ,Envoy Air,Security,403.00
+7,MQ,Envoy Air,Weather,49833.00
+7,NK,Spirit Air Lines,Carrier,76716.00
+7,NK,Spirit Air Lines,Late aircraft,76338.00
+7,NK,Spirit Air Lines,NAS,160830.00
+7,NK,Spirit Air Lines,Security,908.00
+7,NK,Spirit Air Lines,Weather,15239.00
+7,OH,PSA Airlines Inc.,Carrier,188873.00
+7,OH,PSA Airlines Inc.,Late aircraft,299344.00
+7,OH,PSA Airlines Inc.,NAS,84454.00
+7,OH,PSA Airlines Inc.,Security,593.00
+7,OH,PSA Airlines Inc.,Weather,81381.00
+7,OO,SkyWest Airlines Inc.,Carrier,725883.00
+7,OO,SkyWest Airlines Inc.,Late aircraft,328634.00
+7,OO,SkyWest Airlines Inc.,NAS,306333.00
+7,OO,SkyWest Airlines Inc.,Security,2424.00
+7,OO,SkyWest Airlines Inc.,Weather,222290.00
+7,UA,United Air Lines Inc.,Carrier,443061.00
+7,UA,United Air Lines Inc.,Late aircraft,712516.00
+7,UA,United Air Lines Inc.,NAS,506130.00
+7,UA,United Air Lines Inc.,Security,241.00
+7,UA,United Air Lines Inc.,Weather,147134.00
+7,WN,Southwest Airlines Co.,Carrier,597280.00
+7,WN,Southwest Airlines Co.,Late aircraft,1234461.00
+7,WN,Southwest Airlines Co.,NAS,424035.00
+7,WN,Southwest Airlines Co.,Security,4011.00
+7,WN,Southwest Airlines Co.,Weather,100072.00
+7,YX,Republic Airline,Carrier,165380.00
+7,YX,Republic Airline,Late aircraft,224694.00
+7,YX,Republic Airline,NAS,209951.00
+7,YX,Republic Airline,Security,177.00
+7,YX,Republic Airline,Weather,58408.00
+8,AA,American Airlines Inc.,Carrier,675438.00
+8,AA,American Airlines Inc.,Late aircraft,1074559.00
+8,AA,American Airlines Inc.,NAS,280011.00
+8,AA,American Airlines Inc.,Security,2722.00
+8,AA,American Airlines Inc.,Weather,140605.00
+8,AS,Alaska Airlines Inc.,Carrier,87769.00
+8,AS,Alaska Airlines Inc.,Late aircraft,135126.00
+8,AS,Alaska Airlines Inc.,NAS,72272.00
+8,AS,Alaska Airlines Inc.,Security,1699.00
+8,AS,Alaska Airlines Inc.,Weather,7911.00
+8,B6,JetBlue Airways,Carrier,110282.00
+8,B6,JetBlue Airways,Late aircraft,182975.00
+8,B6,JetBlue Airways,NAS,83198.00
+8,B6,JetBlue Airways,Security,628.00
+8,B6,JetBlue Airways,Weather,13358.00
+8,DL,Delta Air Lines Inc.,Carrier,513058.00
+8,DL,Delta Air Lines Inc.,Late aircraft,322743.00
+8,DL,Delta Air Lines Inc.,NAS,194528.00
+8,DL,Delta Air Lines Inc.,Security,511.00
+8,DL,Delta Air Lines Inc.,Weather,57830.00
+8,F9,Frontier Airlines Inc.,Carrier,107928.00
+8,F9,Frontier Airlines Inc.,Late aircraft,195434.00
+8,F9,Frontier Airlines Inc.,NAS,73909.00
+8,F9,Frontier Airlines Inc.,Security,0.00
+8,F9,Frontier Airlines Inc.,Weather,12456.00
+8,G4,Allegiant Air,Carrier,92914.00
+8,G4,Allegiant Air,Late aircraft,90932.00
+8,G4,Allegiant Air,NAS,31047.00
+8,G4,Allegiant Air,Security,668.00
+8,G4,Allegiant Air,Weather,35863.00
+8,HA,Hawaiian Airlines Inc.,Carrier,37600.00
+8,HA,Hawaiian Airlines Inc.,Late aircraft,12084.00
+8,HA,Hawaiian Airlines Inc.,NAS,524.00
+8,HA,Hawaiian Airlines Inc.,Security,301.00
+8,HA,Hawaiian Airlines Inc.,Weather,109.00
+8,MQ,Envoy Air,Carrier,54208.00
+8,MQ,Envoy Air,Late aircraft,166598.00
+8,MQ,Envoy Air,NAS,77484.00
+8,MQ,Envoy Air,Security,506.00
+8,MQ,Envoy Air,Weather,51615.00
+8,NK,Spirit Air Lines,Carrier,65263.00
+8,NK,Spirit Air Lines,Late aircraft,79394.00
+8,NK,Spirit Air Lines,NAS,121159.00
+8,NK,Spirit Air Lines,Security,931.00
+8,NK,Spirit Air Lines,Weather,15901.00
+8,OH,PSA Airlines Inc.,Carrier,129756.00
+8,OH,PSA Airlines Inc.,Late aircraft,220213.00
+8,OH,PSA Airlines Inc.,NAS,49476.00
+8,OH,PSA Airlines Inc.,Security,1377.00
+8,OH,PSA Airlines Inc.,Weather,31555.00
+8,OO,SkyWest Airlines Inc.,Carrier,589077.00
+8,OO,SkyWest Airlines Inc.,Late aircraft,259054.00
+8,OO,SkyWest Airlines Inc.,NAS,207339.00
+8,OO,SkyWest Airlines Inc.,Security,1395.00
+8,OO,SkyWest Airlines Inc.,Weather,175368.00
+8,UA,United Air Lines Inc.,Carrier,344206.00
+8,UA,United Air Lines Inc.,Late aircraft,444799.00
+8,UA,United Air Lines Inc.,NAS,326522.00
+8,UA,United Air Lines Inc.,Security,136.00
+8,UA,United Air Lines Inc.,Weather,60269.00
+8,WN,Southwest Airlines Co.,Carrier,346959.00
+8,WN,Southwest Airlines Co.,Late aircraft,674995.00
+8,WN,Southwest Airlines Co.,NAS,267459.00
+8,WN,Southwest Airlines Co.,Security,2946.00
+8,WN,Southwest Airlines Co.,Weather,56245.00
+8,YX,Republic Airline,Carrier,99901.00
+8,YX,Republic Airline,Late aircraft,117965.00
+8,YX,Republic Airline,NAS,102435.00
+8,YX,Republic Airline,Security,113.00
+8,YX,Republic Airline,Weather,26967.00
+9,AA,American Airlines Inc.,Carrier,495380.00
+9,AA,American Airlines Inc.,Late aircraft,577881.00
+9,AA,American Airlines Inc.,NAS,193450.00
+9,AA,American Airlines Inc.,Security,1667.00
+9,AA,American Airlines Inc.,Weather,81842.00
+9,AS,Alaska Airlines Inc.,Carrier,49301.00
+9,AS,Alaska Airlines Inc.,Late aircraft,57884.00
+9,AS,Alaska Airlines Inc.,NAS,48281.00
+9,AS,Alaska Airlines Inc.,Security,1338.00
+9,AS,Alaska Airlines Inc.,Weather,5796.00
+9,B6,JetBlue Airways,Carrier,57462.00
+9,B6,JetBlue Airways,Late aircraft,73393.00
+9,B6,JetBlue Airways,NAS,93611.00
+9,B6,JetBlue Airways,Security,461.00
+9,B6,JetBlue Airways,Weather,7403.00
+9,DL,Delta Air Lines Inc.,Carrier,335946.00
+9,DL,Delta Air Lines Inc.,Late aircraft,199290.00
+9,DL,Delta Air Lines Inc.,NAS,152467.00
+9,DL,Delta Air Lines Inc.,Security,665.00
+9,DL,Delta Air Lines Inc.,Weather,18945.00
+9,F9,Frontier Airlines Inc.,Carrier,70731.00
+9,F9,Frontier Airlines Inc.,Late aircraft,114598.00
+9,F9,Frontier Airlines Inc.,NAS,41601.00
+9,F9,Frontier Airlines Inc.,Security,0.00
+9,F9,Frontier Airlines Inc.,Weather,10254.00
+9,G4,Allegiant Air,Carrier,30961.00
+9,G4,Allegiant Air,Late aircraft,33872.00
+9,G4,Allegiant Air,NAS,14404.00
+9,G4,Allegiant Air,Security,275.00
+9,G4,Allegiant Air,Weather,11838.00
+9,HA,Hawaiian Airlines Inc.,Carrier,27378.00
+9,HA,Hawaiian Airlines Inc.,Late aircraft,11414.00
+9,HA,Hawaiian Airlines Inc.,NAS,322.00
+9,HA,Hawaiian Airlines Inc.,Security,191.00
+9,HA,Hawaiian Airlines Inc.,Weather,664.00
+9,MQ,Envoy Air,Carrier,46113.00
+9,MQ,Envoy Air,Late aircraft,108637.00
+9,MQ,Envoy Air,NAS,62816.00
+9,MQ,Envoy Air,Security,31.00
+9,MQ,Envoy Air,Weather,28361.00
+9,NK,Spirit Air Lines,Carrier,58244.00
+9,NK,Spirit Air Lines,Late aircraft,55447.00
+9,NK,Spirit Air Lines,NAS,65566.00
+9,NK,Spirit Air Lines,Security,211.00
+9,NK,Spirit Air Lines,Weather,6925.00
+9,OH,PSA Airlines Inc.,Carrier,81686.00
+9,OH,PSA Airlines Inc.,Late aircraft,122703.00
+9,OH,PSA Airlines Inc.,NAS,35744.00
+9,OH,PSA Airlines Inc.,Security,366.00
+9,OH,PSA Airlines Inc.,Weather,13583.00
+9,OO,SkyWest Airlines Inc.,Carrier,372078.00
+9,OO,SkyWest Airlines Inc.,Late aircraft,134860.00
+9,OO,SkyWest Airlines Inc.,NAS,131450.00
+9,OO,SkyWest Airlines Inc.,Security,1075.00
+9,OO,SkyWest Airlines Inc.,Weather,88572.00
+9,UA,United Air Lines Inc.,Carrier,183562.00
+9,UA,United Air Lines Inc.,Late aircraft,267731.00
+9,UA,United Air Lines Inc.,NAS,239013.00
+9,UA,United Air Lines Inc.,Security,0.00
+9,UA,United Air Lines Inc.,Weather,26178.00
+9,WN,Southwest Airlines Co.,Carrier,258031.00
+9,WN,Southwest Airlines Co.,Late aircraft,460534.00
+9,WN,Southwest Airlines Co.,NAS,205670.00
+9,WN,Southwest Airlines Co.,Security,2339.00
+9,WN,Southwest Airlines Co.,Weather,27109.00
+9,YX,Republic Airline,Carrier,68416.00
+9,YX,Republic Airline,Late aircraft,109532.00
+9,YX,Republic Airline,NAS,122160.00
+9,YX,Republic Airline,Security,400.00
+9,YX,Republic Airline,Weather,18367.00
+10,AA,American Airlines Inc.,Carrier,519047.00
+10,AA,American Airlines Inc.,Late aircraft,744072.00
+10,AA,American Airlines Inc.,NAS,234298.00
+10,AA,American Airlines Inc.,Security,1913.00
+10,AA,American Airlines Inc.,Weather,46644.00
+10,AS,Alaska Airlines Inc.,Carrier,78075.00
+10,AS,Alaska Airlines Inc.,Late aircraft,78086.00
+10,AS,Alaska Airlines Inc.,NAS,62126.00
+10,AS,Alaska Airlines Inc.,Security,616.00
+10,AS,Alaska Airlines Inc.,Weather,5664.00
+10,B6,JetBlue Airways,Carrier,79945.00
+10,B6,JetBlue Airways,Late aircraft,120061.00
+10,B6,JetBlue Airways,NAS,124236.00
+10,B6,JetBlue Airways,Security,182.00
+10,B6,JetBlue Airways,Weather,4359.00
+10,DL,Delta Air Lines Inc.,Carrier,428231.00
+10,DL,Delta Air Lines Inc.,Late aircraft,299039.00
+10,DL,Delta Air Lines Inc.,NAS,211795.00
+10,DL,Delta Air Lines Inc.,Security,846.00
+10,DL,Delta Air Lines Inc.,Weather,16887.00
+10,F9,Frontier Airlines Inc.,Carrier,83993.00
+10,F9,Frontier Airlines Inc.,Late aircraft,162645.00
+10,F9,Frontier Airlines Inc.,NAS,59322.00
+10,F9,Frontier Airlines Inc.,Security,0.00
+10,F9,Frontier Airlines Inc.,Weather,7772.00
+10,G4,Allegiant Air,Carrier,57875.00
+10,G4,Allegiant Air,Late aircraft,75823.00
+10,G4,Allegiant Air,NAS,28522.00
+10,G4,Allegiant Air,Security,207.00
+10,G4,Allegiant Air,Weather,13155.00
+10,HA,Hawaiian Airlines Inc.,Carrier,50137.00
+10,HA,Hawaiian Airlines Inc.,Late aircraft,21082.00
+10,HA,Hawaiian Airlines Inc.,NAS,926.00
+10,HA,Hawaiian Airlines Inc.,Security,231.00
+10,HA,Hawaiian Airlines Inc.,Weather,639.00
+10,MQ,Envoy Air,Carrier,52610.00
+10,MQ,Envoy Air,Late aircraft,131578.00
+10,MQ,Envoy Air,NAS,73920.00
+10,MQ,Envoy Air,Security,432.00
+10,MQ,Envoy Air,Weather,21519.00
+10,NK,Spirit Air Lines,Carrier,58315.00
+10,NK,Spirit Air Lines,Late aircraft,44459.00
+10,NK,Spirit Air Lines,NAS,82842.00
+10,NK,Spirit Air Lines,Security,535.00
+10,NK,Spirit Air Lines,Weather,2224.00
+10,OH,PSA Airlines Inc.,Carrier,84273.00
+10,OH,PSA Airlines Inc.,Late aircraft,139781.00
+10,OH,PSA Airlines Inc.,NAS,44713.00
+10,OH,PSA Airlines Inc.,Security,340.00
+10,OH,PSA Airlines Inc.,Weather,8728.00
+10,OO,SkyWest Airlines Inc.,Carrier,501368.00
+10,OO,SkyWest Airlines Inc.,Late aircraft,159320.00
+10,OO,SkyWest Airlines Inc.,NAS,134444.00
+10,OO,SkyWest Airlines Inc.,Security,863.00
+10,OO,SkyWest Airlines Inc.,Weather,86833.00
+10,UA,United Air Lines Inc.,Carrier,208211.00
+10,UA,United Air Lines Inc.,Late aircraft,250915.00
+10,UA,United Air Lines Inc.,NAS,325440.00
+10,UA,United Air Lines Inc.,Security,1.00
+10,UA,United Air Lines Inc.,Weather,13043.00
+10,WN,Southwest Airlines Co.,Carrier,380211.00
+10,WN,Southwest Airlines Co.,Late aircraft,713078.00
+10,WN,Southwest Airlines Co.,NAS,231735.00
+10,WN,Southwest Airlines Co.,Security,2910.00
+10,WN,Southwest Airlines Co.,Weather,21289.00
+10,YX,Republic Airline,Carrier,80815.00
+10,YX,Republic Airline,Late aircraft,173654.00
+10,YX,Republic Airline,NAS,181058.00
+10,YX,Republic Airline,Security,231.00
+10,YX,Republic Airline,Weather,11159.00
+11,AA,American Airlines Inc.,Carrier,496137.00
+11,AA,American Airlines Inc.,Late aircraft,628350.00
+11,AA,American Airlines Inc.,NAS,275124.00
+11,AA,American Airlines Inc.,Security,2284.00
+11,AA,American Airlines Inc.,Weather,51074.00
+11,AS,Alaska Airlines Inc.,Carrier,46078.00
+11,AS,Alaska Airlines Inc.,Late aircraft,63689.00
+11,AS,Alaska Airlines Inc.,NAS,65228.00
+11,AS,Alaska Airlines Inc.,Security,468.00
+11,AS,Alaska Airlines Inc.,Weather,6150.00
+11,B6,JetBlue Airways,Carrier,106529.00
+11,B6,JetBlue Airways,Late aircraft,165634.00
+11,B6,JetBlue Airways,NAS,98329.00
+11,B6,JetBlue Airways,Security,402.00
+11,B6,JetBlue Airways,Weather,1757.00
+11,DL,Delta Air Lines Inc.,Carrier,445090.00
+11,DL,Delta Air Lines Inc.,Late aircraft,320539.00
+11,DL,Delta Air Lines Inc.,NAS,283899.00
+11,DL,Delta Air Lines Inc.,Security,1156.00
+11,DL,Delta Air Lines Inc.,Weather,30651.00
+11,F9,Frontier Airlines Inc.,Carrier,80182.00
+11,F9,Frontier Airlines Inc.,Late aircraft,180663.00
+11,F9,Frontier Airlines Inc.,NAS,83898.00
+11,F9,Frontier Airlines Inc.,Security,0.00
+11,F9,Frontier Airlines Inc.,Weather,4499.00
+11,G4,Allegiant Air,Carrier,39690.00
+11,G4,Allegiant Air,Late aircraft,71427.00
+11,G4,Allegiant Air,NAS,39829.00
+11,G4,Allegiant Air,Security,272.00
+11,G4,Allegiant Air,Weather,21018.00
+11,HA,Hawaiian Airlines Inc.,Carrier,37896.00
+11,HA,Hawaiian Airlines Inc.,Late aircraft,17137.00
+11,HA,Hawaiian Airlines Inc.,NAS,471.00
+11,HA,Hawaiian Airlines Inc.,Security,284.00
+11,HA,Hawaiian Airlines Inc.,Weather,1641.00
+11,MQ,Envoy Air,Carrier,48474.00
+11,MQ,Envoy Air,Late aircraft,114259.00
+11,MQ,Envoy Air,NAS,86786.00
+11,MQ,Envoy Air,Security,342.00
+11,MQ,Envoy Air,Weather,36673.00
+11,NK,Spirit Air Lines,Carrier,46469.00
+11,NK,Spirit Air Lines,Late aircraft,46472.00
+11,NK,Spirit Air Lines,NAS,94852.00
+11,NK,Spirit Air Lines,Security,539.00
+11,NK,Spirit Air Lines,Weather,2171.00
+11,OH,PSA Airlines Inc.,Carrier,108675.00
+11,OH,PSA Airlines Inc.,Late aircraft,229654.00
+11,OH,PSA Airlines Inc.,NAS,69764.00
+11,OH,PSA Airlines Inc.,Security,1183.00
+11,OH,PSA Airlines Inc.,Weather,20260.00
+11,OO,SkyWest Airlines Inc.,Carrier,431008.00
+11,OO,SkyWest Airlines Inc.,Late aircraft,152218.00
+11,OO,SkyWest Airlines Inc.,NAS,253402.00
+11,OO,SkyWest Airlines Inc.,Security,352.00
+11,OO,SkyWest Airlines Inc.,Weather,148776.00
+11,UA,United Air Lines Inc.,Carrier,235908.00
+11,UA,United Air Lines Inc.,Late aircraft,375898.00
+11,UA,United Air Lines Inc.,NAS,416368.00
+11,UA,United Air Lines Inc.,Security,0.00
+11,UA,United Air Lines Inc.,Weather,28429.00
+11,WN,Southwest Airlines Co.,Carrier,313766.00
+11,WN,Southwest Airlines Co.,Late aircraft,657321.00
+11,WN,Southwest Airlines Co.,NAS,284959.00
+11,WN,Southwest Airlines Co.,Security,3690.00
+11,WN,Southwest Airlines Co.,Weather,16540.00
+11,YX,Republic Airline,Carrier,95861.00
+11,YX,Republic Airline,Late aircraft,185081.00
+11,YX,Republic Airline,NAS,181998.00
+11,YX,Republic Airline,Security,202.00
+11,YX,Republic Airline,Weather,15260.00
+12,AA,American Airlines Inc.,Carrier,560450.00
+12,AA,American Airlines Inc.,Late aircraft,790462.00
+12,AA,American Airlines Inc.,NAS,212207.00
+12,AA,American Airlines Inc.,Security,2532.00
+12,AA,American Airlines Inc.,Weather,63844.00
+12,AS,Alaska Airlines Inc.,Carrier,84029.00
+12,AS,Alaska Airlines Inc.,Late aircraft,126436.00
+12,AS,Alaska Airlines Inc.,NAS,86322.00
+12,AS,Alaska Airlines Inc.,Security,1337.00
+12,AS,Alaska Airlines Inc.,Weather,11989.00
+12,B6,JetBlue Airways,Carrier,166259.00
+12,B6,JetBlue Airways,Late aircraft,248367.00
+12,B6,JetBlue Airways,NAS,118027.00
+12,B6,JetBlue Airways,Security,1325.00
+12,B6,JetBlue Airways,Weather,15109.00
+12,DL,Delta Air Lines Inc.,Carrier,686199.00
+12,DL,Delta Air Lines Inc.,Late aircraft,517160.00
+12,DL,Delta Air Lines Inc.,NAS,311718.00
+12,DL,Delta Air Lines Inc.,Security,887.00
+12,DL,Delta Air Lines Inc.,Weather,74001.00
+12,F9,Frontier Airlines Inc.,Carrier,129257.00
+12,F9,Frontier Airlines Inc.,Late aircraft,233948.00
+12,F9,Frontier Airlines Inc.,NAS,70423.00
+12,F9,Frontier Airlines Inc.,Security,0.00
+12,F9,Frontier Airlines Inc.,Weather,7279.00
+12,G4,Allegiant Air,Carrier,74437.00
+12,G4,Allegiant Air,Late aircraft,124693.00
+12,G4,Allegiant Air,NAS,52296.00
+12,G4,Allegiant Air,Security,853.00
+12,G4,Allegiant Air,Weather,34939.00
+12,HA,Hawaiian Airlines Inc.,Carrier,62654.00
+12,HA,Hawaiian Airlines Inc.,Late aircraft,40613.00
+12,HA,Hawaiian Airlines Inc.,NAS,2037.00
+12,HA,Hawaiian Airlines Inc.,Security,270.00
+12,HA,Hawaiian Airlines Inc.,Weather,4544.00
+12,MQ,Envoy Air,Carrier,70151.00
+12,MQ,Envoy Air,Late aircraft,179874.00
+12,MQ,Envoy Air,NAS,89234.00
+12,MQ,Envoy Air,Security,375.00
+12,MQ,Envoy Air,Weather,39619.00
+12,NK,Spirit Air Lines,Carrier,91619.00
+12,NK,Spirit Air Lines,Late aircraft,93646.00
+12,NK,Spirit Air Lines,NAS,106157.00
+12,NK,Spirit Air Lines,Security,1306.00
+12,NK,Spirit Air Lines,Weather,4771.00
+12,OH,PSA Airlines Inc.,Carrier,189986.00
+12,OH,PSA Airlines Inc.,Late aircraft,390368.00
+12,OH,PSA Airlines Inc.,NAS,66542.00
+12,OH,PSA Airlines Inc.,Security,796.00
+12,OH,PSA Airlines Inc.,Weather,40102.00
+12,OO,SkyWest Airlines Inc.,Carrier,871661.00
+12,OO,SkyWest Airlines Inc.,Late aircraft,441531.00
+12,OO,SkyWest Airlines Inc.,NAS,324146.00
+12,OO,SkyWest Airlines Inc.,Security,1082.00
+12,OO,SkyWest Airlines Inc.,Weather,333444.00
+12,UA,United Air Lines Inc.,Carrier,265817.00
+12,UA,United Air Lines Inc.,Late aircraft,400591.00
+12,UA,United Air Lines Inc.,NAS,322747.00
+12,UA,United Air Lines Inc.,Security,0.00
+12,UA,United Air Lines Inc.,Weather,40458.00
+12,WN,Southwest Airlines Co.,Carrier,432083.00
+12,WN,Southwest Airlines Co.,Late aircraft,816606.00
+12,WN,Southwest Airlines Co.,NAS,250474.00
+12,WN,Southwest Airlines Co.,Security,6462.00
+12,WN,Southwest Airlines Co.,Weather,19226.00
+12,YX,Republic Airline,Carrier,143384.00
+12,YX,Republic Airline,Late aircraft,312140.00
+12,YX,Republic Airline,NAS,182369.00
+12,YX,Republic Airline,Security,519.00
+12,YX,Republic Airline,Weather,41266.00

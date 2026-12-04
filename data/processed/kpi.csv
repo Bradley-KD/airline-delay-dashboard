@@ -1,0 +1,2 @@
+scheduled_flights,cancelled_flights,diverted_flights,flights,delayed_flights,delay_minutes,sum_arr_delay
+7001619,102876,19258,6879484,1534638,118781929.00,58506597.00
